@@ -1,6 +1,6 @@
 import React, { useMemo, useState } from "react";
 import { createRoot } from "react-dom/client";
-import { CalendarDays, Clock3, Heart, Menu, Sparkles, Wallet, Users, Bell, ChartNoAxesCombined, Settings, FileText, CheckCircle2, ArrowRight, ChevronDown, X, Instagram, MessageCircle, Scissors, BadgeCheck, CreditCard, CalendarCheck, Flower2 } from "lucide-react";
+import { CalendarDays, Clock3, Heart, Menu, Sparkles, Wallet, Users, Bell, ChartNoAxesCombined, Settings, FileText, CheckCircle2, ArrowRight, ChevronDown, X, MessageCircle, Scissors, BadgeCheck, CreditCard, CalendarCheck, Flower2 } from "lucide-react";
 import { procedures, promotions } from "./data";
 import "./style.css";
 
