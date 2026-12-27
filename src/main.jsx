@@ -6,7 +6,7 @@ import {
   CalendarDays, Clock3, Heart, Menu, Sparkles, Wallet, Users, Bell,
   ChartNoAxesCombined, Settings, FileText, CheckCircle2, ArrowRight,
   ChevronDown, X, MessageCircle, Scissors, BadgeCheck, CreditCard,
-  CalendarCheck, Flower2
+  CalendarCheck, Flower2, Instagram
 } from "lucide-react";
 import { procedures, promotions } from "./data";
 import "./style.css";
