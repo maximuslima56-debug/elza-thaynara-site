@@ -1,31 +1,15 @@
+HTML
+
 <!doctype html>
 <html lang="pt-BR">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Elza Thaynara Lash Designer</title>
-  <style>
-    body { font-family: Arial; padding: 20px; }
-    #erro { color: red; white-space: pre-wrap; }
-  </style>
-</head>
-<body>
-  <div id="root">Testando carregamento do sistema...</div>
-  <pre id="erro"></pre>
-
-  <script>
-    window.addEventListener("error", function(e) {
-      document.getElementById("erro").textContent =
-        "ERRO: " + (e.message || "Falha ao carregar arquivo") +
-        "\nArquivo: " + (e.filename || "");
-    });
-
-    window.addEventListener("unhandledrejection", function(e) {
-      document.getElementById("erro").textContent =
-        "ERRO: " + e.reason;
-    });
-  </script>
-
-  <script type="module" src="/elza-thaynara-site/src/main.jsx"></script>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#fff8f8" />
+    <title>Elza Thaynara Lash Designer</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
 </html>
